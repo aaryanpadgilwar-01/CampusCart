@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CampusCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header>
+
+    <div class="header-center">
+        <img src="logo.png" alt="logo">
+        <div>
+            <h2>CampusCart</h2>
+            <p class="college">Walchand College of Engineering</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="sell.html">Sell</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+
+</header>
+
+
+    
+    <main>
+         <section class="intro">
+    <h2>Welcome to CampusCart</h2>
+    <p>
+        CampusCart is a student marketplace where you can buy, sell, and rent books,
+        electronics, and daily essentials within your campus easily.
+    </p>
+    <p><strong>Buy • Sell • Rent – All in One Place</strong></p>
+</section>
+        
+       <section class="categories">
+    <h2>Categories</h2>
+
+    <div class="cat-box">
+
+        <a href="buy.html" class="card-link">
+            <div class="card">Buy Items</div>
+        </a>
+
+        <a href="rent.html" class="card-link">
+            <div class="card">Rent Items</div>
+        </a>
+
+        <a href="sell.html" class="card-link">
+            <div class="card">Sell Items</div>
+        </a>
+
+    </div>
+</section>
+
+        
+        <section class="listings">
+            <h2>Listings</h2>
+
+            <div class="items">
+
+                <div class="item">
+                    <img src="https://th.bing.com/th/id/R.8ae6bd6889b87aebdf70bf868abf31aa?rik=HDoaNXZIjW4bBw&riu=http%3a%2f%2fecx.images-amazon.com%2fimages%2fI%2f612GJRXTVJL._SX258_BO1%2c204%2c203%2c200_.jpg&ehk=qPvCURyp39DXKrpFnQuqxIJmyrAvzn9zaWp%2f1v6R%2bu0%3d&risl=&pid=ImgRaw&r=0" alt="book">
+                    <h3>Engineering Mechanics Book</h3>
+                    <p>Price: ₹200</p>
+                    <p>Seller: 9876543210</p>
+                    <button onclick="highlight(this); showContact('9876543210')">Buy</button>
+                    <button onclick="highlight(this); showContact('9876543210')">Rent</button>
+                </div>
+
+                <div class="item">
+                    <img src="https://as2.ftcdn.net/v2/jpg/04/36/45/73/1000_F_436457314_TiZmj0RfuGs42e7SmmjI8QvOc2uM0DqJ.jpg" alt="calculator">
+                    <h3>Scientific Calculator</h3>
+                    <p>Price: ₹400</p>
+                    <p>Seller: 9123456780</p>
+                    <button onclick="highlight(this); showContact('9876543210')">Buy</button>
+                    <button onclick="highlight(this); showContact('9876543210')">Rent</button>
+                </div>
+
+                <div class="item">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.DduaJWN_CP_utU4atToyugHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="kettle">
+                    <h3>Electric Kettle</h3>
+                    <p>Price: ₹600</p>
+                    <p>Seller: 9988776655</p>
+                    <button onclick="highlight(this); showContact('9876543210')">Buy</button>
+                    <button onclick="highlight(this); showContact('9876543210')">Rent</button>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    
+    <footer>
+        <p>© 2026 CampusCart | Walchand College of Engineering</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

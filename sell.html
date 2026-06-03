@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sell Item - CampusCart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h2>CampusCart</h2>
+        <p>Walchand College of Engineering</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="sell.html">Sell</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+</header>
+
+<main>
+    <section class="intro">
+    <h2>Sell Items</h2>
+    <p>
+        Turn your unused items into cash by selling them easily within your campus.
+    </p>
+</section>
+    <section class="form-section">
+        <h2>List Your Item</h2>
+
+        <form  onsubmit="submitForm()">
+            <label>Item Name:</label><br>
+            <input type="text" id="itemName"><br><br>
+
+            <label>Price:</label><br>
+            <input type="text" id="price"><br><br>
+
+            <label>Contact Number:</label><br>
+            <input type="text" id="contact"><br><br>
+
+            <label>Type:</label><br>
+            <select>
+                <option>Sell</option>
+                <option>Rent</option>
+            </select><br><br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 CampusCart | Walchand College of Engineering</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
