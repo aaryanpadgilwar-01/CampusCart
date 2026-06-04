@@ -295,5 +295,158 @@ input, select {
     .items {
         grid-template-columns: 1fr;
     }
+    .footer-container{
 
+        flex-direction:column;
+
+        text-align:center;
+    }
+
+}
+/* ==========================
+         FOOTER
+========================== */
+
+footer{
+    background-color:#111;
+    color:#ddd;
+
+    padding:50px 30px 0;
+    margin-top:40px;
+}
+
+/* Main Footer Layout */
+
+.footer-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    flex-wrap:wrap;
+
+    gap:30px;
+}
+
+/* Each Column */
+
+.footer-section{
+
+    flex:1;
+
+    min-width:180px;
+}
+
+/* Heading */
+
+.footer-section h3{
+
+    color:#facc15;
+
+    font-size:18px;
+
+    margin-bottom:15px;
+
+    letter-spacing:1px;
+}
+
+/* Text */
+
+.footer-section p{
+
+    color:#bdbdbd;
+
+    font-size:14px;
+
+    line-height:1.8;
+}
+
+/* Links */
+
+.footer-section a{
+
+    display:block;
+
+    color:#bdbdbd;
+
+    text-decoration:none;
+
+    margin-bottom:10px;
+
+    font-size:14px;
+}
+
+/* Hover Effect */
+
+.footer-section a:hover{
+
+    color:#3de40e;
+
+    padding-left:5px;
+
+    transition:0.3s;
+}
+
+/* Social */
+
+.socials{
+
+    margin-top:15px;
+}
+
+.socials span{
+
+    margin-right:15px;
+
+    cursor:pointer;
+
+    font-size:14px;
+}
+
+
+.socials span:hover{
+
+    color:rgb(47, 16, 219);
+}
+
+/* Copyright Section */
+
+.footer-bottom{
+
+    margin-top:40px;
+
+    background-color:#000;
+
+    text-align:center;
+
+    padding:15px;
+
+    border-top:1px solid #333;
+}
+
+.footer-bottom p{
+    
+    margin:0;
+
+    color:#999;
+
+    font-size:13px;
+}
+.faq-item{
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.faq-item:hover{
+    color:rgb(219, 17, 17);
+    padding-left:8px;
+}
+.footer-item{
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.footer-item:hover{
+    color:burlywood;
+    padding-left:8px;
 }
