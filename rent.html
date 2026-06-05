@@ -32,7 +32,17 @@
 </section>
     <section class="listings">
         <h2>Items Available for Rent</h2>
-
+       <div class="search-box">
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search for books, electronics, hostel items..."
+        onkeyup="searchItems()"
+   >
+   </div>
+      <p id="noResult" style="display:none; text-align:center; font-size:18px; color:red;">
+    No items found 😕
+</p>
         <div class="items">
             
     <!-- 1. Scientific Calculator -->

@@ -42,13 +42,22 @@
     <p><strong>Buy • Sell • Rent – All in One Place</strong></p>
 
     <!-- BUTTON AREA -->
-    <div class="intro-buttons">
+   <!-- CATEGORY BAR -->
+<div class="category-bar">
 
-        <a href="buy.html" class="intro-btn buy-btn">Buy Items</a>
-        <a href="sell.html" class="intro-btn sell-btn">Sell Items</a>
-        <a href="rent.html" class="intro-btn rent-btn">Rent Items</a>
+    <button class="cat-btn active" onclick="filterCategory('all')">All</button>
 
-    </div>
+    <button class="cat-btn" onclick="filterCategory('books')">📚 Books</button>
+
+    <button class="cat-btn" onclick="filterCategory('electronics')">💻 Electronics</button>
+
+    <button class="cat-btn" onclick="filterCategory('hostel')">🏠 Hostel</button>
+
+    <button class="cat-btn" onclick="filterCategory('stationery')">✏ Stationery</button>
+
+    <button class="cat-btn" onclick="filterCategory('clothing')">👕 Clothing</button>
+
+</div>
 </section>
         
        <section class="categories">
@@ -74,7 +83,57 @@
         
         <section class="listings">
             <h2>Listings</h2>
+          <div class="search-box">
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search for books, electronics, hostel items..."
+        onkeyup="searchItems()"
+    />
+      <p id="noResult" style="display:none; text-align:center; font-size:18px; color:red;">
+    No items found 😕
+</p>
+    <!-- FILTER SECTION -->
+<div class="filter-bar">
 
+    <!-- Filter Icon Button -->
+    <button class="filter-icon" onclick="toggleFilter()">
+        ☰ Filters
+    </button>
+
+    <!-- FILTER PANEL -->
+    <div class="filter-panel" id="filterPanel">
+
+        <h3>Filter Items</h3>
+
+        <!-- CATEGORY -->
+        <label>Category</label>
+        <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="books">Books</option>
+            <option value="electronics">Electronics</option>
+            <option value="hostel">Hostel Items</option>
+            <option value="stationery">Stationery</option>
+            <option value="clothing">Clothing</option>
+        </select>
+
+        <!-- TYPE -->
+        <label>Type</label>
+        <select id="typeFilter">
+            <option value="all">All</option>
+            <option value="buy">Buy</option>
+            <option value="rent">Rent</option>
+        </select>
+
+        <!-- BUTTONS -->
+        <div class="filter-buttons">
+            <button onclick="applyFilter()">Apply</button>
+            <button onclick="resetFilter()">Reset</button>
+        </div>
+
+    </div>
+</div>
+       </div>
             <div class="items">
 
                <!-- 1. Engineering Book -->
