@@ -45,6 +45,46 @@
       <p id="noResult" style="display:none; text-align:center; font-size:18px; color:red;">
     No items found 😕
 </p>
+<div class="filter-bar">
+
+    <!-- Filter Icon Button -->
+    <button class="filter-icon" onclick="toggleFilter()">
+        ☰ Filters
+    </button>
+
+    <!-- FILTER PANEL -->
+    <div class="filter-panel" id="filterPanel">
+
+        <h3>Filter Items</h3>
+
+        <!-- CATEGORY -->
+        <label>Category</label>
+        <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="books">Books</option>
+            <option value="electronics">Electronics</option>
+            <option value="hostel">Hostel Items</option>
+            <option value="stationery">Stationery</option>
+            <option value="clothing">Clothing</option>
+        </select>
+
+        <!-- TYPE -->
+        <label>Type</label>
+        <select id="typeFilter">
+            <option value="all">All</option>
+            <option value="buy">Buy</option>
+            <option value="rent">Rent</option>
+        </select>
+
+        <!-- BUTTONS -->
+        <div class="filter-buttons">
+            <button onclick="applyFilter()">Apply</button>
+            <button onclick="resetFilter()">Reset</button>
+        </div>
+
+    </div>
+</div>
+       </div>
 <div class="items">
 
         <!-- 1. Physics Book -->
