@@ -711,3 +711,71 @@ footer{
     padding: 15px;
     margin: 10px auto;
 }
+/* SELL PAGE CARD */
+
+.sell-card{
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 30px;
+    background: hsl(0, 6%, 19%);
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.sell-card h2{
+    text-align: center;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.sell-desc{
+    text-align: center;
+    color: #bdbdbd;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.sell-card form{
+    display: flex;
+    flex-direction: column;
+}
+
+.sell-card label{
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.sell-card input,
+.sell-card select{
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    background: #2a2a2a;
+    color: white;
+    font-size: 15px;
+}
+
+.sell-card input:focus,
+.sell-card select:focus{
+    outline: none;
+    border-color: #4caf50;
+}
+
+.sell-btn{
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4caf50;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.sell-btn:hover{
+    background: #43a047;
+    transform: translateY(-2px);
+}

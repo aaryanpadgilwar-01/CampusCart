@@ -5,8 +5,10 @@ window.onload = function () {
 }
     
 };
+
 function highlight(button) {
-    button.style.backgroundColor = "lightgreen";
+    button.innerHTML = "✓ Selected";
+    button.style.backgroundColor = "#2ecc71";
 }
 function showContact(number) {
     alert("Contact Seller: " + number);
@@ -30,15 +32,7 @@ function submitForm() {
     
 }
 
-function searchItem() {
-    let value = document.getElementById("search").value.toLowerCase();
 
-    if (value === "physics book" || value === "study table" || value === "drafter") {
-        alert("Item available!");
-    } else {
-        alert("Item not found");
-    }
-}
  
 function searchItems() {
     let input = document.getElementById("searchInput").value.toLowerCase();

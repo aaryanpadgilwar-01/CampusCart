@@ -24,34 +24,49 @@
 </header>
 
 <main>
-    <section class="intro">
+   <section class="intro">
     <h2>Sell Items</h2>
     <p>
         Turn your unused items into cash by selling them easily within your campus.
     </p>
 </section>
-    <section class="form-section">
-        <h2>List Your Item</h2>
 
-        <form  onsubmit="submitForm()">
-            <label>Item Name:</label><br>
-            <input type="text" id="itemName"><br><br>
+<section class="form-section">
 
-            <label>Price:</label><br>
-            <input type="text" id="price"><br><br>
+    <div class="sell-card">
 
-            <label>Contact Number:</label><br>
-            <input type="text" id="contact"><br><br>
+        <h2>📦 List Your Item</h2>
 
-            <label>Type:</label><br>
+        <p class="sell-desc">
+            Fill in the details below to list your item for sale or rent on CampusCart.
+        </p>
+
+        <form onsubmit="submitForm()">
+
+            <label>📦 Item Name</label>
+            <input type="text" id="itemName" placeholder="Enter item name">
+
+            <label>💰 Price</label>
+            <input type="text" id="price" placeholder="Enter price">
+
+            <label>📞 Contact Number</label>
+            <input type="text" id="contact" placeholder="Enter contact number">
+
+            <label>🔄 Type</label>
             <select>
                 <option>Sell</option>
                 <option>Rent</option>
-            </select><br><br>
+            </select>
 
-            <button type="submit">Submit</button>
+            <button type="submit" class="sell-btn">
+                List Item
+            </button>
+
         </form>
-    </section>
+
+    </div>
+
+</section>
 </main>
 
 
