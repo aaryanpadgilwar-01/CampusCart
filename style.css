@@ -779,3 +779,121 @@ footer{
     background: #43a047;
     transform: translateY(-2px);
 }
+
+/* MAIN PROFILE SECTION */
+
+.profile{
+    max-width:1200px;
+    margin:40px auto;
+    padding:20px;
+}
+
+/* PROFILE CARD */
+
+.profile-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.profile-avatar{
+    font-size:80px;
+    margin-bottom:10px;
+}
+
+.profile-card h2{
+    color:#1f3b5c;
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.college{
+    color:#666;
+    font-size:18px;
+}
+
+.rating{
+    font-size:28px;
+    margin-top:15px;
+}
+
+/* STATS */
+
+.profile-stats{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin:35px 0;
+    flex-wrap:wrap;
+}
+
+.stat-box{
+    width:250px;
+    background:white;
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.stat-box h3{
+    font-size:42px;
+    color:#2ea44f;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    font-size:18px;
+    color:#555;
+}
+
+/* MY LISTINGS */
+
+.my-listings{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.my-listings h2{
+    color:#1f3b5c;
+    margin-bottom:20px;
+}
+
+.listing-item{
+    background:#f5f7fa;
+    padding:15px 20px;
+    margin-bottom:15px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.listing-item:hover{
+    background:#e8eef5;
+    transform:translateY(-2px);
+}
+
+/* BUTTON */
+
+.profile-actions{
+    text-align:center;
+    margin-top:25px;
+}
+
+.profile-actions button{
+    background:#1f3b5c;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.profile-actions button:hover{
+    background:#2d537d;
+}
