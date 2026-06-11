@@ -203,37 +203,86 @@ nav a:hover {
 .listings {
     padding: 20px;
 }
-
-.items{
- display: grid;
+ .items{
+    display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    justify-items: center;  
-    
+    gap: 30px;
+    justify-items: center;
+    padding: 20px;
 }
 
-
-.item {
-    
-    background-color: white;
-    padding: 10px;
-    border: 1px solid #ccc;
+.item{
+    background: rgb(235, 238, 238);
+    width: 100%;
+    max-width: 280px;
+    padding: 18px;
+    border-radius: 15px;
     text-align: center;
 
-    
-     width: 100%;
-    max-width: 250px;
-    margin: auto;  
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
 
+    transition: all 0.3s ease;
 }
 
-.item img {
-    
-    width: 100%;
-    height: 180px;       
-    object-fit: contain; 
 
-    
+.item img{
+    width: 100%;
+    height: 220px;
+    object-fit: scale-down;
+
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.item:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.price{
+    font-size: 28px;
+    font-weight: bold;
+    color: #28a745;
+    margin: 12px 0;
+}
+.item p{
+    color: #555;
+    margin: 6px 0;
+}
+
+.id{
+    font-size: 14px;
+    color: #888;
+}
+.item .btn{
+    margin-top: 15px;
+
+    background: #2d6cdf;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 25px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn-buy{
+    background: #28a745 !important;
+}
+
+.btn-rent{
+    background: #2d6cdf !important;
+}
+
+.item .btn:hover{
+    background: #1f57bb;
+    transform: scale(1.05);
 }
 
 button {
