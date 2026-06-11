@@ -503,24 +503,24 @@ footer{
     width: 80%;          /* IMPORTANT FIX */
 }
 /* BUTTON CONTAINER */
-.intro-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    margin-top: 25px;
-    flex-wrap: wrap;
-}
+
 
 /* COMMON BUTTON STYLE */
+.intro-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
 .intro-btn {
-    padding: 15px 35px;
+    width: 220px;
+    padding: 15px 0;
     font-size: 18px;
     font-weight: bold;
     text-decoration: none;
     border-radius: 10px;
     transition: 0.3s ease;
     color: white;
-    min-width: 150px;
     text-align: center;
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
 }
@@ -762,7 +762,7 @@ footer{
     border-color: #4caf50;
 }
 
-.sell-btn{
+.sells-btn{
     margin-top: 20px;
     padding: 12px;
     border: none;
@@ -897,3 +897,6 @@ footer{
 .profile-actions button:hover{
     background:#2d537d;
 }
+
+
+
