@@ -8,155 +8,126 @@
 </head>
 <body>
 
-<header>
-       <div class="header-center">
-        <img src="logo.png" alt="logo">
-        <div>
-            <h2>CampusCart</h2>
-            <p class="college">Walchand College of Engineering</p>
+    <header>
+        <div class="header-center">
+            <img src="logo.png" alt="logo">
+            <div>
+                <h2>CampusCart</h2>
+                <p class="college">Walchand College of Engineering</p>
+            </div>
         </div>
-    </div>
-      
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="buy.html">Buy</a>
-        <a href="rent.html">Rent</a>
-        <a href="sell.html">Sell</a>
-        <a href="profile.html">Profile</a>
-    </nav>
-</header>
-
-<main>
-   <section class="intro">
-    <h2>Sell Items</h2>
-    <p>
-        Turn your unused items into cash by selling them easily within your campus.
-    </p>
-</section>
-
-<section class="form-section">
-
-    <div class="sell-card">
-
-        <h2>📦 List Your Item</h2>
-
-        <p class="sell-desc">
-            Fill in the details below to list your item for sale or rent on CampusCart.
-        </p>
-
-        <form onsubmit="submitForm()">
-
-            <label>📦 Item Name</label>
-            <input type="text" id="itemName" placeholder="Enter item name">
-
-            <label>💰 Price</label>
-            <input type="text" id="price" placeholder="Enter price">
-              <label>📂 Category</label><br>
-
-<select id="category">
-    <option>Books</option>
-    <option>Electronics</option>
-    <option>Hostel Items</option>
-    <option>Stationery</option>
-    <option>Clothing</option>
-    <option>Transport</option>
-</select><br><br>
-<label>🖼 Image URL</label><br>
-
-<input
-    type="text"
-    id="image"
-    placeholder="Paste image URL here"
-><br><br>
-            <label>📞 Contact Number</label>
-            <input type="text" id="contact" placeholder="Enter contact number">
-
-            <label>🔄 Type</label>
-            <select>
-                <option>Sell</option>
-                <option>Rent</option>
-            </select>
-
-            <button type="submit" class="sells-btn">
-                List Item
-            </button>
-
-        </form>
-
-    </div>
-
-</section>
-</main>
-
-
-<footer>
-
-    <div class="footer-container">
-
-        <!-- About -->
-        <div class="footer-section">
-            <h3>CampusCart</h3>
-            <p>
-                CampusCart is a student marketplace where users can buy,
-                sell and rent books, electronics and hostel essentials.
-            </p>
-        </div>
-
-        <!-- Quick Links -->
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-
+        <nav>
             <a href="index.html">Home</a>
             <a href="buy.html">Buy</a>
             <a href="rent.html">Rent</a>
             <a href="sell.html">Sell</a>
             <a href="profile.html">Profile</a>
-        </div>
+        </nav>
+    </header>
 
-        <!-- Categories -->
-        <div class="footer-section">
-    <h3>Categories</h3>
+    <main>
+        <section class="intro">
+            <h2>Sell Items</h2>
+            <p>Turn your unused items into cash by selling them easily within your campus.</p>
+        </section>
 
-    <p class="footer-item">📚 Books & Notes</p>
-    <p class="footer-item">💻 Electronics</p>
-    <p class="footer-item">🏠 Hostel Essentials</p>
-    <p class="footer-item">⌚ Accessories</p>
-</div>
+        <section class="form-section">
+            <div class="sell-card">
+                <h2>📦 List Your Item</h2>
+                <p class="sell-desc">
+                    Fill in the details below to list your item for sale or rent on CampusCart.
+                </p>
 
-        <!-- FAQ -->
-        <div class="footer-section">
-    <h3>FAQs</h3>
+                <form onsubmit="submitForm()">
+                    <label>📦 Item Name</label>
+                    <input type="text" id="itemName" placeholder="Enter item name">
 
-    <p class="faq-item">❓ How do I buy an item?</p>
-    <p class="faq-item">❓ How do I sell an item?</p>
-    <p class="faq-item">❓ How does renting work?</p>
-    <p class="faq-item">❓ Is CampusCart free?</p>
-</div>
+                    <label>💰 Price</label>
+                    <input type="text" id="price" placeholder="Enter price">
 
-        <!-- Contact -->
-        <div class="footer-section">
-            <h3>Contact Us</h3>
+                    <label>📂 Category</label>
+                    <select id="category">
+                        <option>Books</option>
+                        <option>Electronics</option>
+                        <option>Hostel Items</option>
+                        <option>Stationery</option>
+                        <option>Clothing</option>
+                        <option>Transport</option>
+                    </select>
 
-            <p>support@campuscart.com</p>
-            <p>+91 9876543210</p>
-            <p>Sangli, Maharashtra</p>
+                    <label>🖼 Image URL</label>
+                    <input type="text" id="image" placeholder="Paste image URL here">
 
-            <div class="socials">
-                <span>Instagram</span>
-                <span>LinkedIn</span>
-                <span>Twitter</span>
+                    <label>📞 Contact Number</label>
+                    <input type="text" id="contact" placeholder="Enter contact number">
+
+                    <label>🔄 Type</label>
+                    <select id="type">
+                        <option>Sell</option>
+                        <option>Rent</option>
+                    </select>
+
+                    <button type="submit" class="sells-btn">
+                        List Item
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>CampusCart</h3>
+                <p>
+                    CampusCart is a student marketplace where users can buy,
+                    sell and rent books, electronics and hostel essentials.
+                </p>
             </div>
 
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="buy.html">Buy</a>
+                <a href="rent.html">Rent</a>
+                <a href="sell.html">Sell</a>
+                <a href="profile.html">Profile</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <p class="footer-item">📚 Books & Notes</p>
+                <p class="footer-item">💻 Electronics</p>
+                <p class="footer-item">🏠 Hostel Essentials</p>
+                <p class="footer-item">⌚ Accessories</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>FAQs</h3>
+                <p class="faq-item">❓ How do I buy an item?</p>
+                <p class="faq-item">❓ How do I sell an item?</p>
+                <p class="faq-item">❓ How does renting work?</p>
+                <p class="faq-item">❓ Is CampusCart free?</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>support@campuscart.com</p>
+                <p>+91 9876543210</p>
+                <p>Sangli, Maharashtra</p>
+                <div class="socials">
+                    <span>Instagram</span>
+                    <span>LinkedIn</span>
+                    <span>Twitter</span>
+                </div>
+            </div>
         </div>
 
-    </div>
+        <div class="footer-bottom">
+            <p>© 2026 CampusCart. All Rights Reserved.</p>
+        </div>
+    </footer>
 
-    <!-- Copyright -->
-    <div class="footer-bottom">
-        <p>© 2026 CampusCart. All Rights Reserved.</p>
-    </div>
-
-</footer>
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>

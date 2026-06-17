@@ -8,293 +8,205 @@
 </head>
 <body>
 
-<header>
-
-      <div class="header-center">
-        <img src="logo.png" alt="logo">
-        <div>
-            <h2>CampusCart</h2>
-            <p class="college">Walchand College of Engineering</p>
+    <header>
+        <div class="header-center">
+            <img src="logo.png" alt="logo">
+            <div>
+                <h2>CampusCart</h2>
+                <p class="college">Walchand College of Engineering</p>
+            </div>
         </div>
-    </div>
-    <!-- <div class="logo">
-        <h2>CampusCart</h2>
-        <p>Walchand College of Engineering</p>
-    </div> -->
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="buy.html">Buy</a>
-        <a href="rent.html">Rent</a>
-        <a href="sell.html">Sell</a>
-        <a href="profile.html">Profile</a>
-    </nav>
-</header>
-
-<main>
-    <section class="intro">
-    <h2>Rent Items</h2>
-    <p>
-        Rent items for short-term use and save money on things you don’t need permanently.
-    </p>
-</section>
-    <section class="listings">
-        <h2>Items Available for Rent</h2>
-       <div class="search-box">
-    <input 
-        type="text" 
-        id="searchInput" 
-        placeholder="Search for books, electronics, hostel items..."
-        onkeyup="searchItems()"
-   >
-   </div>
-      <p id="noResult" style="display:none; text-align:center; font-size:18px; color:red;">
-    No items found 😕
-</p>
-<div class="filter-bar">
-
-    <!-- Filter Icon Button -->
-    <button class="filter-icon" onclick="toggleFilter()">
-        ☰ Filters
-    </button>
-
-    <!-- FILTER PANEL -->
-    <div class="filter-panel" id="filterPanel">
-
-        <h3>Filter Items</h3>
-
-        <!-- CATEGORY -->
-        <label>Category</label>
-        <select id="categoryFilter">
-            <option value="all">All</option>
-            <option value="books">Books</option>
-            <option value="electronics">Electronics</option>
-            <option value="hostel">Hostel Items</option>
-            <option value="stationery">Stationery</option>
-            <option value="clothing">Clothing</option>
-        </select>
-
-        <!-- TYPE -->
-        <label>Type</label>
-        <select id="typeFilter">
-            <option value="all">All</option>
-            <option value="buy">Buy</option>
-            <option value="rent">Rent</option>
-        </select>
-
-        <!-- BUTTONS -->
-        <div class="filter-buttons">
-            <button onclick="applyFilter()">Apply</button>
-            <button onclick="resetFilter()">Reset</button>
-        </div>
-
-    </div>
-</div>
-       </div>
-        <div class="items">
-            
-    <!-- 1. Scientific Calculator -->
-    <div class="item" data-category="electronics" data-type="rent" data-price="low">
-        <img src="https://as2.ftcdn.net/v2/jpg/04/36/45/73/1000_F_436457314_TiZmj0RfuGs42e7SmmjI8QvOc2uM0DqJ.jpg">
-
-        <h3>Scientific Calculator</h3>
-        <p>Rent: ₹50/day</p>
-        <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1789</p>
-       
-
-        <button class="btn btn-rent"
-            onclick="highlight(this); showContact('9988776655')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 2. Electric Iron -->
-    <div class="item" data-category="electronics" data-type="rent" data-price="low">
-        <img src="https://tse2.mm.bing.net/th/id/OIP.ycDLyJTcZJsO6dy2OkbnwAHaHa">
-
-        <h3>Electric Iron</h3>
-        <p>Rent: ₹30/day</p>
-         <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1489</p>
-         
-
-        <button class="btn btn-rent"
-            onclick="highlight(this); showContact('9871234560')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 3. Power Bank -->
-    <div class="item" data-category="electronics" data-type="rent" data-price="low">
-        <img src="https://tse2.mm.bing.net/th/id/OIP.S2VXyx4kkJIUxZU6iCTIqQHaFF">
-
-        <h3>Power Bank</h3>
-        <p>Rent: ₹30/day</p>
-         <p>Seller:Campus Student</p>
-        <p class="id">ID: CC-1226</p>
-        
-
-        <button class="btn btn-rent"
-            onclick="highlight(this); showContact('9876543210')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 4. Cycle -->
-    <div class="item" data-category="transport" data-type="rent" data-price="medium">
-        <img src="https://m.media-amazon.com/images/I/81jNExE5yYL._SL1500_.jpg">
-
-        <h3>Cycle</h3>
-        <p>Rent: ₹100/day</p>
-         <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1587</p>
-        
-
-        <button class="btn btn-rent"
-            onclick="highlight(this); showContact('9123456780')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 5. Kettle -->
-    <div class="item" data-category="hostel" data-type="rent" data-price="low">
-        <img src="https://tse4.mm.bing.net/th/id/OIP.xbrmaAjmjFcMXKdyXkCOegHaHa">
-
-        <h3>Kettle</h3>
-        <p>Rent: ₹40/day</p>
-         <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1887</p>
-
-        <button class="btn btn-rent"
-            onclick="highlight(this); showContact('9988776655')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 6. Drafter -->
-    <div class="item" data-category="stationery" data-type="rent" data-price="medium">
-        <img src="https://m.media-amazon.com/images/I/51MJEdPUQsL._SX425_.jpg">
-
-        <h3>Drafter</h3>
-        <p>Rent: ₹20/day</p>
-         <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1222</p>
-        
-
-        <button class="btn btn-rent"
-            onclick="highlight(this); showContact('9012345678')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 7. Study Table -->
-    <div class="item" data-category="electronics" data-type="rent" data-price="high">
-        <img src="https://tse1.mm.bing.net/th/id/OIP.0lxRsfgkqLRRKOtUJqEjHQHaHa?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3">
-
-        <h3>DSLR Camera</h3>
-        <p>Rent: ₹50/day</p>
-         <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1222</p>
-
-        <button class="btn btn-rent"
-            onclick="showContact('9876543210')">
-            Rent
-        </button>
-    </div>
-
-    <!-- 8. Table Lamp -->
-   
-
-    <!-- 9. Lab Coat -->
-    <div class="item" data-category="clothing" data-type="rent" data-price="medium">
-        <img src="https://tse1.mm.bing.net/th/id/OIP.LvNFF-EJbp7LjfRHKAzTOQHaKw?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3">
-
-        <h3>Lab Coat</h3>
-        <p>Rent: ₹10/day</p>
-         <p>Seller:Campus Student</p>
-         <p class="id">ID: CC-1125</p>
-
-        <button class="btn btn-rent"
-            onclick="showContact('9988776655')">
-            Rent
-        </button>
-    </div>
-
-    
-        </div>
-    </section>
-</main>
-
-<footer>
-
-    <div class="footer-container">
-
-        <!-- About -->
-        <div class="footer-section">
-            <h3>CampusCart</h3>
-            <p>
-                CampusCart is a student marketplace where users can buy,
-                sell and rent books, electronics and hostel essentials.
-            </p>
-        </div>
-
-        <!-- Quick Links -->
-        <div class="footer-section">
-            <h3>Quick Links</h3>
-
+        <nav>
             <a href="index.html">Home</a>
             <a href="buy.html">Buy</a>
             <a href="rent.html">Rent</a>
             <a href="sell.html">Sell</a>
             <a href="profile.html">Profile</a>
-        </div>
+        </nav>
+    </header>
 
-        <!-- Categories -->
-        <div class="footer-section">
-    <h3>Categories</h3>
+    <main>
+        <section class="intro">
+            <h2>Rent Items</h2>
+            <p>Rent items for short-term use and save money on things you don’t need permanently.</p>
+        </section>
 
-    <p class="footer-item">📚 Books & Notes</p>
-    <p class="footer-item">💻 Electronics</p>
-    <p class="footer-item">🏠 Hostel Essentials</p>
-    <p class="footer-item">⌚ Accessories</p>
-</div>
-
-        <!-- FAQ -->
-        <div class="footer-section">
-    <h3>FAQs</h3>
-
-    <p class="faq-item">❓ How do I buy an item?</p>
-    <p class="faq-item">❓ How do I sell an item?</p>
-    <p class="faq-item">❓ How does renting work?</p>
-    <p class="faq-item">❓ Is CampusCart free?</p>
-</div>
-
-        <!-- Contact -->
-        <div class="footer-section">
-            <h3>Contact Us</h3>
-
-            <p>support@campuscart.com</p>
-            <p>+91 9876543210</p>
-            <p>Sangli, Maharashtra</p>
-
-            <div class="socials">
-                <span>Instagram</span>
-                <span>LinkedIn</span>
-                <span>Twitter</span>
+        <section class="listings">
+            <h2>Items Available for Rent</h2>
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search for books, electronics, hostel items..."
+                    onkeyup="searchItems()"
+                >
             </div>
 
+            <p id="noResult" style="display:none; text-align:center; font-size:18px; color:red;">
+                No items found 😕
+            </p>
+
+            <div class="filter-bar">
+                <button class="filter-icon" onclick="toggleFilter()">
+                    ☰ Filters
+                </button>
+
+                <div class="filter-panel" id="filterPanel">
+                    <h3>Filter Items</h3>
+
+                    <label>Category</label>
+                    <select id="categoryFilter">
+                        <option value="all">All</option>
+                        <option value="books">Books</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="hostel">Hostel Items</option>
+                        <option value="stationery">Stationery</option>
+                        <option value="clothing">Clothing</option>
+                    </select>
+
+                    <label>Type</label>
+                    <select id="typeFilter">
+                        <option value="all">All</option>
+                        <option value="buy">Buy</option>
+                        <option value="rent">Rent</option>
+                    </select>
+
+                    <div class="filter-buttons">
+                        <button onclick="applyFilter()">Apply</button>
+                        <button onclick="resetFilter()">Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="items">
+                <div class="item" data-category="electronics" data-type="rent" data-price="low">
+                    <img src="https://as2.ftcdn.net/v2/jpg/04/36/45/73/1000_F_436457314_TiZmj0RfuGs42e7SmmjI8QvOc2uM0DqJ.jpg" alt="Scientific Calculator">
+                    <h3>Scientific Calculator</h3>
+                    <p>Rent: ₹50/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1789</p>
+                    <button class="btn btn-rent" onclick="highlight(this); showContact('9988776655')">Rent</button>
+                </div>
+
+                <div class="item" data-category="electronics" data-type="rent" data-price="low">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.ycDLyJTcZJsO6dy2OkbnwAHaHa" alt="Electric Iron">
+                    <h3>Electric Iron</h3>
+                    <p>Rent: ₹30/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1489</p>
+                    <button class="btn btn-rent" onclick="highlight(this); showContact('9871234560')">Rent</button>
+                </div>
+
+                <div class="item" data-category="electronics" data-type="rent" data-price="low">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.S2VXyx4kkJIUxZU6iCTIqQHaFF" alt="Power Bank">
+                    <h3>Power Bank</h3>
+                    <p>Rent: ₹30/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1226</p>
+                    <button class="btn btn-rent" onclick="highlight(this); showContact('9876543210')">Rent</button>
+                </div>
+
+                <div class="item" data-category="transport" data-type="rent" data-price="medium">
+                    <img src="https://m.media-amazon.com/images/I/81jNExE5yYL._SL1500_.jpg" alt="Cycle">
+                    <h3>Cycle</h3>
+                    <p>Rent: ₹100/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1587</p>
+                    <button class="btn btn-rent" onclick="highlight(this); showContact('9123456780')">Rent</button>
+                </div>
+
+                <div class="item" data-category="hostel" data-type="rent" data-price="low">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.xbrmaAjmjFcMXKdyXkCOegHaHa" alt="Kettle">
+                    <h3>Kettle</h3>
+                    <p>Rent: ₹40/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1887</p>
+                    <button class="btn btn-rent" onclick="highlight(this); showContact('9988776655')">Rent</button>
+                </div>
+
+                <div class="item" data-category="stationery" data-type="rent" data-price="medium">
+                    <img src="https://m.media-amazon.com/images/I/51MJEdPUQsL._SX425_.jpg" alt="Drafter">
+                    <h3>Drafter</h3>
+                    <p>Rent: ₹20/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1222</p>
+                    <button class="btn btn-rent" onclick="highlight(this); showContact('9012345678')">Rent</button>
+                </div>
+
+                <div class="item" data-category="electronics" data-type="rent" data-price="high">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.0lxRsfgkqLRRKOtUJqEjHQHaHa?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="DSLR Camera">
+                    <h3>DSLR Camera</h3>
+                    <p>Rent: ₹50/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1222</p>
+                    <button class="btn btn-rent" onclick="showContact('9876543210')">Rent</button>
+                </div>
+
+                <div class="item" data-category="clothing" data-type="rent" data-price="medium">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.LvNFF-EJbp7LjfRHKAzTOQHaKw?r=0&cb=thfc1falcon2&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Lab Coat">
+                    <h3>Lab Coat</h3>
+                    <p>Rent: ₹10/day</p>
+                    <p>Seller: Campus Student</p>
+                    <p class="id">ID: CC-1125</p>
+                    <button class="btn btn-rent" onclick="showContact('9988776655')">Rent</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>CampusCart</h3>
+                <p>
+                    CampusCart is a student marketplace where users can buy,
+                    sell and rent books, electronics and hostel essentials.
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="buy.html">Buy</a>
+                <a href="rent.html">Rent</a>
+                <a href="sell.html">Sell</a>
+                <a href="profile.html">Profile</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Categories</h3>
+                <p class="footer-item">📚 Books & Notes</p>
+                <p class="footer-item">💻 Electronics</p>
+                <p class="footer-item">🏠 Hostel Essentials</p>
+                <p class="footer-item">⌚ Accessories</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>FAQs</h3>
+                <p class="faq-item">❓ How do I buy an item?</p>
+                <p class="faq-item">❓ How do I sell an item?</p>
+                <p class="faq-item">❓ How does renting work?</p>
+                <p class="faq-item">❓ Is CampusCart free?</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>support@campuscart.com</p>
+                <p>+91 9876543210</p>
+                <p>Sangli, Maharashtra</p>
+                <div class="socials">
+                    <span>Instagram</span>
+                    <span>LinkedIn</span>
+                    <span>Twitter</span>
+                </div>
+            </div>
         </div>
 
-    </div>
+        <div class="footer-bottom">
+            <p>© 2026 CampusCart. All Rights Reserved.</p>
+        </div>
+    </footer>
 
-    <!-- Copyright -->
-    <div class="footer-bottom">
-        <p>© 2026 CampusCart. All Rights Reserved.</p>
-    </div>
-
-</footer>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
