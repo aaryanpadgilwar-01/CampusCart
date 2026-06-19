@@ -26,9 +26,9 @@ function highlight(button) {
     button.style.backgroundColor = "#2ecc71";
 }
 
-function showContact(number) {
-    alert("Contact Seller: " + number);
-}
+// function showContact(number) {
+//     alert("Contact Seller: " + number);
+// }
 
 function searchItems() {
     let input = document.getElementById("searchInput").value.toLowerCase();
